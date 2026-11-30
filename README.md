@@ -1,195 +1,114 @@
-[![Profile Views](https://komarev.com/ghpvc/?username=thechampusman&style=for-the-badge&color=0e75b6)](https://github.com/thechampusman)
-[![GitHub Followers](https://img.shields.io/github/followers/thechampusman?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/thechampusman?tab=followers)
-[![GitHub Stars](https://img.shields.io/github/stars/thechampusman?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/thechampusman)
-
-
-## Hi, I'm Usman Gour 👋
-
-Full‑stack developer from Delhi. I build fast, reliable apps with Flutter, Python (Flask), and Firebase.
-
-- Portfolio: https://thechampusman.dev/
-- Email: usmangourworkid@gmail.com
-- LinkedIn: https://www.linkedin.com/in/thechampusman/
-
-### Tech I use
-
-<img src="https://skillicons.dev/icons?i=dart,flutter,python,flask,firebase,mongodb,js,git,docker&perline=9" alt="tech" />
-
-### GitHub at a glance
-
-![Stats](https://github-readme-stats.vercel.app/api?username=thechampusman&show_icons=true&theme=tokyonight&hide_border=true)
-
-Top projects: [PrimeWinTools](https://github.com/thechampusman/PrimeWinTools) • [flutter_unicornCLI](https://github.com/thechampusman/flutter_unicornCLI)
-
-
-
-## 🤝 Connect With Me</h2>
-
-
-
-<div align="center">---
-
-
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:usmangourworkid@gmail.com)<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thechampusman/)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://thechampsoftwares.netlify.app)## 📊 GitHub Stats
-
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/thechampusman)
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/thechampusman)<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white&labelColor=667eea"/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thechampusman)
-
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white&labelColor=764ba2"/><p align="center">
-
-</div>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=f093fb"/>  <img src="https://github-readme-stats.vercel.app/api?username=thechampusman&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub stats"/>
-
----
-
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white&labelColor=4facfe"/>  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thechampusman&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top languages"/>
-
 <div align="center">
 
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:06b6d4&height=190&section=header&text=Usman%20Gour&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Delhi%2C%20India&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Usman Gour, full-stack developer from Delhi, India">
 
-### 💭 *"The best way to predict the future is to create it"*
+<a href="https://thechampusman.dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=6366F1&center=true&vCenter=true&width=640&lines=Flutter+apps+for+Android%2C+iOS+and+desktop;Python+backends+and+local+AI+tools;Windows+utilities+that+fix+everyday+annoyances;Android+tinkerer+%C2%B7+ROMs+%C2%B7+ADB" alt="Flutter apps for Android, iOS and desktop. Python backends and local AI tools. Windows utilities that fix everyday annoyances. Android tinkerer."></a>
 
-<br/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-thechampusman.dev-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://thechampusman.dev/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thechampusman/) [![Email](https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:usmangourworkid@gmail.com)
 
-**🎯 Open for collaborations** • **🚀 Always learning** • **💡 Passionate about innovation**
-
----
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer&animation=twinkling)
-
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black&labelColor=00f2fe"/>
-
-**⭐ Thanks for visiting! Feel free to explore my repositories below ⭐**
-
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=667eea"/>##  Connect
+[![Profile views](https://komarev.com/ghpvc/?username=thechampusman&style=flat-square&color=4f46e5&label=profile+views)](https://github.com/thechampusman) [![Followers](https://img.shields.io/github/followers/thechampusman?style=flat-square&color=06b6d4&logo=github)](https://github.com/thechampusman?tab=followers) [![Stars](https://img.shields.io/github/stars/thechampusman?style=flat-square&color=f59e0b&logo=github&label=stars)](https://github.com/thechampusman?tab=repositories&sort=stargazers)
 
 </div>
-<img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white&labelColor=764ba2"/>
 
-<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=f093fb"/><p align="center">
+## 👋 About me
 
-  <a href="mailto:usmangourworkid@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+- 🧑‍💻 Full-stack developer from **Delhi, India**. I build fast, reliable apps with **Flutter**, **Python (Flask)** and **Firebase**.
+- 🪟 I like making Windows tools that fix everyday annoyances, like [Debloater](https://github.com/thechampusman/android-debloater) and [PrimeWinTools](https://github.com/thechampusman/PrimeWinTools).
+- 🤖 Exploring local LLMs and RAG with Ollama in [IslamicRAG](https://github.com/thechampusman/IslamicRAG).
+- 📱 Android tinkerer: my [Ported ROMs](https://github.com/thechampusman/Ported-ROMs) app passed **1,000+ downloads** on the Play Store.
+- 🤝 Open to collaborations. Reach me on [LinkedIn](https://www.linkedin.com/in/thechampusman/) or by [email](mailto:usmangourworkid@gmail.com).
 
-</div>  <a href="https://thechampsoftwares.netlify.app"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
+## 🛠️ Tech I use
 
-  <a href="https://www.linkedin.com/in/thechampusman/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-
-<br/>  <a href="https://github.com/thechampusman"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dart,flutter,python,flask,firebase,mongodb,nodejs,js,cs,git,docker,androidstudio&perline=12" alt="Dart, Flutter, Python, Flask, Firebase, MongoDB, Node.js, JavaScript, C#, Git, Docker, Android Studio">
 </p>
 
-<!-- Featured Projects with Enhanced Cards -->
-
-<h2 align="center"><div align="center">
-
-  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40">
-
-  <b>Featured Projects</b>**Check out my repositories below for more projects! 👇**
-
-</h2>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer&animation=twinkling" alt="Footer"/>
-
-<div align="center">
-
-</div>
+## 🚀 Featured projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🛠️ PrimeWinTools
-*Flutter Desktop + Win32 API*
+### 🦄 [FlutterUnicorn CLI](https://github.com/thechampusman/flutter_unicornCLI)
+One-letter shortcuts for everyday Flutter and Git commands, plus an interactive menu of 30 commands (`f m`).
 
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=thechampusman&repo=PrimeWinTools&theme=radical&hide_border=true&border_radius=15)](https://github.com/thechampusman/PrimeWinTools)
-
-🔹 Windows productivity suite  
-🔹 Clipboard history manager  
-🔹 System optimization tools
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) [![Stars](https://img.shields.io/github/stars/thechampusman/flutter_unicornCLI?style=flat-square&color=f59e0b&label=%E2%98%85)](https://github.com/thechampusman/flutter_unicornCLI/stargazers)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🦄 Flutter Unicorn CLI  
-*Dart CLI Tool + Automation*
+### 📱 [Debloater](https://github.com/thechampusman/android-debloater)
+A Windows app that removes Android bloatware over ADB, no root needed. Safety ratings, undo, a phone health check and phone tweaks.
 
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=thechampusman&repo=flutter_unicornCLI&theme=radical&hide_border=true&border_radius=15)](https://github.com/thechampusman/flutter_unicornCLI)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) [![Release](https://img.shields.io/github/v/release/thechampusman/android-debloater?style=flat-square&color=2563eb)](https://github.com/thechampusman/android-debloater/releases/latest)
 
-🔹 Flutter development automation  
-🔹 Project scaffolding tool  
-🔹 Developer productivity boost
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧰 [PrimeWinTools](https://github.com/thechampusman/PrimeWinTools)
+Clipboard history and system cleanup for Windows in one Flutter desktop app.
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) [![Stars](https://img.shields.io/github/stars/thechampusman/PrimeWinTools?style=flat-square&color=f59e0b&label=%E2%98%85)](https://github.com/thechampusman/PrimeWinTools/stargazers)
+
+</td>
+<td width="50%" valign="top">
+
+### 🕌 [IslamicRAG](https://github.com/thechampusman/IslamicRAG)
+A local, private assistant that answers questions from your own Islamic sources, with citations. Runs on Ollama.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) [![Stars](https://img.shields.io/github/stars/thechampusman/IslamicRAG?style=flat-square&color=f59e0b&label=%E2%98%85)](https://github.com/thechampusman/IslamicRAG/stargazers)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧹 [Remove Flutter/Dart comments](https://github.com/thechampusman/remove_flutter_dart_comments)
+Strips every comment from a Flutter project's Dart files while leaving strings untouched.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) [![Stars](https://img.shields.io/github/stars/thechampusman/remove_flutter_dart_comments?style=flat-square&color=f59e0b&label=%E2%98%85)](https://github.com/thechampusman/remove_flutter_dart_comments/stargazers)
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 [Ported ROMs](https://github.com/thechampusman/Ported-ROMs)
+Search and download ported Android ROMs by device. Published on the Play Store with 1,000+ downloads.
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 
 </td>
 </tr>
 </table>
 
-<br/>
+<p align="center"><a href="https://github.com/thechampusman?tab=repositories">See all repositories →</a></p>
 
-**🌟 Other Notable Projects:**
-- 📱 **ROM Distribution Platform** - 1K+ Play Store downloads
-- 🔐 **Secure Notes App** - Full-stack with JWT auth
-- ⚙️ **Various System Utilities** - Desktop optimization tools
+## 📊 GitHub stats
 
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=thechampusman&theme=tokyonight&hide_border=true&border_radius=12&disable_animations=true&background=0d1117">
+    <img src="https://streak-stats.demolab.com?user=thechampusman&theme=default&hide_border=true&border_radius=12&disable_animations=true&background=f6f8fa" height="170" alt="Contribution streak">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=thechampusman&layout=compact&langs_count=6&hide=html,css,cmake,c%2B%2B,swift,objective-c&theme=tokyonight&hide_border=true&border_radius=12&disable_animations=true&bg_color=0d1117">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thechampusman&layout=compact&langs_count=6&hide=html,css,cmake,c%2B%2B,swift,objective-c&theme=default&hide_border=true&border_radius=12&disable_animations=true&bg_color=f6f8fa" height="170" alt="Most used languages: Dart, C#, Python and more">
+  </picture>
+</p>
 
-<br/>
-
-<!-- GitHub Stats with Custom Theme -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
-  <b>GitHub Analytics</b>
-</h2>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=thechampusman&show_icons=true&theme=radical&hide_border=true&border_radius=15&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&text_color=FFFFFF" width="49%"/>
-<img src="https://streak-stats.demolab.com?user=thechampusman&theme=radical&hide_border=true&border_radius=15&background=0D1117&stroke=0000&ring=F85D7F&fire=F8D866&currStreakLabel=FFFFFF" width="49%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thechampusman&layout=compact&theme=radical&hide_border=true&border_radius=15&bg_color=0D1117&title_color=F85D7F&text_color=FFFFFF" width="49%"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thechampusman&theme=tokyo-night&bg_color=0D1117&color=F8D866&line=F85D7F&point=FFFFFF&area=true&hide_border=true&border_radius=15" width="49%"/>
-
-</div>
-
-<br/>
-
-<!-- Connect Section with Animated Icons -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40">
-  <b>Let's Connect & Build Something Amazing</b>
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40">
-</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thechampusman/thechampusman/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/thechampusman/thechampusman/output/github-contribution-grid-snake.svg" alt="A snake eating my contribution graph">
+  </picture>
+</p>
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=667eea)](mailto:usmangourworkid@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=764ba2)](https://thechampsoftwares.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=f093fb)](https://www.linkedin.com/in/thechampusman/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=4facfe)](https://github.com/thechampusman)
+**⭐ Thanks for stopping by. If something here helps you, a star means a lot.**
 
-<br/><br/>
-
-### 💭 *"Great software is built with passion, precision, and purpose"*
-
-**🎯 Open for collaborations • 🚀 Always learning • 💡 Love solving complex problems**
-
-<br/>
-
----
-
-**⭐ Like what you see? Check out my repositories below! ⭐**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,25:764ba2,50:f093fb,75:4facfe,100:00f2fe&height=120&section=footer&animation=twinkling" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:06b6d4&height=110&section=footer" width="100%" alt="">
 
 </div>
